@@ -1,0 +1,49 @@
+<svg viewBox="0 0 800 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgRest" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140c06"/>
+      <stop offset="50%" stop-color="#241508"/>
+      <stop offset="100%" stop-color="#361f0b"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgRest)"/>
+  <circle cx="400" cy="250" r="180" fill="rgba(245, 158, 11, 0.12)" filter="blur(30px)"/>
+
+  <!-- Browser Frame -->
+  <rect x="50" y="40" width="700" height="420" rx="16" fill="#1e1308" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+  <rect x="50" y="40" width="700" height="42" rx="16" fill="#2d1c0b"/>
+  <circle cx="80" cy="61" r="6" fill="#ff5f56"/><circle cx="100" cy="61" r="6" fill="#ffbd2e"/><circle cx="120" cy="61" r="6" fill="#27c93f"/>
+  <rect x="160" y="50" width="480" height="22" rx="6" fill="rgba(0,0,0,0.4)"/>
+  <text x="400" y="65" fill="#64748b" font-family="'Space Grotesk', sans-serif" font-size="11" text-anchor="middle">https://gourmet-haven.darshanmalhi.dev</text>
+
+  <!-- Restaurant Hero -->
+  <text x="400" y="150" fill="#ffffff" font-family="'Space Grotesk', sans-serif" font-size="28" font-weight="bold" text-anchor="middle">GOURMET HAVEN • LUXURY DINING</text>
+  <text x="400" y="180" fill="#fcd34d" font-family="'Space Grotesk', sans-serif" font-size="13" text-anchor="middle">Artisanal Cuisine • Reserve Your Private Table Online</text>
+
+  <rect x="330" y="205" width="140" height="32" rx="16" fill="url(#amberGrad)"/>
+  <text x="400" y="226" fill="#ffffff" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="bold" text-anchor="middle">BOOK A TABLE</text>
+
+  <!-- Menu Filter Cards inside Mockup -->
+  <rect x="80" y="260" width="200" height="175" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(245,158,11,0.25)"/>
+  <circle cx="180" cy="310" r="35" fill="rgba(245,158,11,0.2)"/>
+  <text x="180" y="318" fill="#f59e0b" font-size="28" text-anchor="middle">🥩</text>
+  <text x="180" y="370" fill="#ffffff" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="bold" text-anchor="middle">Signature Steak</text>
+  <text x="180" y="395" fill="#f59e0b" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">$48.00</text>
+
+  <rect x="300" y="260" width="200" height="175" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(245,158,11,0.25)"/>
+  <circle cx="400" cy="310" r="35" fill="rgba(245,158,11,0.2)"/>
+  <text x="400" y="318" fill="#f59e0b" font-size="28" text-anchor="middle">🍝</text>
+  <text x="400" y="370" fill="#ffffff" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="bold" text-anchor="middle">Truffle Pasta</text>
+  <text x="400" y="395" fill="#f59e0b" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">$32.00</text>
+
+  <rect x="520" y="260" width="200" height="175" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(245,158,11,0.25)"/>
+  <circle cx="620" cy="310" r="35" fill="rgba(245,158,11,0.2)"/>
+  <text x="620" y="318" fill="#f59e0b" font-size="28" text-anchor="middle">🍰</text>
+  <text x="620" y="370" fill="#ffffff" font-family="'Space Grotesk', sans-serif" font-size="15" font-weight="bold" text-anchor="middle">Velvet Dessert</text>
+  <text x="620" y="395" fill="#f59e0b" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">$18.00</text>
+</svg>

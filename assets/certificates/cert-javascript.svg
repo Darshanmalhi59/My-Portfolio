@@ -1,0 +1,36 @@
+<svg viewBox="0 0 800 550" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="certBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a14"/>
+      <stop offset="100%" stop-color="#12162d"/>
+    </linearGradient>
+    <linearGradient id="goldAccentCert" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="550" fill="url(#certBg2)"/>
+  <rect x="25" y="25" width="750" height="500" rx="12" fill="none" stroke="url(#goldAccentCert)" stroke-width="2"/>
+  <rect x="35" y="35" width="730" height="480" rx="8" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <circle cx="400" cy="110" r="40" fill="rgba(245, 158, 11, 0.12)" stroke="#f59e0b" stroke-width="2"/>
+  <text x="400" y="122" fill="#f59e0b" font-size="34" text-anchor="middle">⚡</text>
+
+  <text x="400" y="190" fill="#94a3b8" font-family="'Space Grotesk', sans-serif" font-size="14" letter-spacing="4" text-anchor="middle">CERTIFICATE OF EXCELLENCE</text>
+  <text x="400" y="235" fill="#ffffff" font-family="'Space Grotesk', sans-serif" font-size="32" font-weight="bold" text-anchor="middle">JavaScript ES6+ &amp; DOM Architecture</text>
+  
+  <text x="400" y="275" fill="#a0aec0" font-family="'Outfit', sans-serif" font-size="16" text-anchor="middle">Presented with Highest Honors to</text>
+  
+  <text x="400" y="330" fill="url(#goldAccentCert)" font-family="'Space Grotesk', sans-serif" font-size="36" font-weight="900" text-anchor="middle">DARSHAN MALHI (DASHU RAJA)</text>
+  <line x1="220" y1="345" x2="580" y2="345" stroke="rgba(245,158,11,0.4)" stroke-width="1.5"/>
+
+  <text x="400" y="385" fill="#cbd5e1" font-family="'Outfit', sans-serif" font-size="14" text-anchor="middle">For advanced proficiency in Asynchronous ECMAScript, Fetch APIs, DOM Event Systems,</text>
+  <text x="400" y="410" fill="#cbd5e1" font-family="'Outfit', sans-serif" font-size="14" text-anchor="middle">HTML5 Canvas Rendering, LocalStorage State Engines &amp; Zero-Dependency Web Apps.</text>
+
+  <text x="120" y="480" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="12">CREDENTIAL ID: DM-JS-7731</text>
+  <text x="120" y="500" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="12">STATUS: OFFICIALLY VERIFIED</text>
+
+  <text x="680" y="480" fill="#94a3b8" font-family="'Space Grotesk', sans-serif" font-size="12" text-anchor="end">ISSUED: 2025</text>
+  <text x="680" y="500" fill="#f59e0b" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="bold" text-anchor="end">ADVANCED CODING ACADEMY</text>
+</svg>

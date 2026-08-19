@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>Darshan Malhi (Dashu Raja) | Frontend Developer & UI/UX Craftsman</title>
+  <meta name="title" content="Darshan Malhi (Dashu Raja) | Frontend Developer & UI/UX Craftsman">
+  <meta name="description" content="Portfolio of Darshan Malhi (Dashu Raja), a Creative Frontend Developer specializing in modern HTML5, CSS3 glassmorphism, responsive web applications, and high-performance JavaScript.">
+  <meta name="keywords" content="Darshan Malhi, Dashu Raja, Darshanmalhi59, Frontend Developer, Web Designer, JavaScript Developer, HTML5, CSS3, Glassmorphism, Portfolio, Pakistan Developer">
+  <meta name="author" content="Darshan Malhi">
+  <meta name="theme-color" content="#060813">
+
+  <!-- Open Graph / WhatsApp / Facebook Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/Darshanmalhi59/portfolio">
+  <meta property="og:title" content="Darshan Malhi | Frontend Developer & Creative UI Engineer">
+  <meta property="og:description" content="I build modern, interactive, and high-performance web experiences with sub-second speeds and zero framework bloat.">
+  <meta property="og:image" content="darshan.jpg">
+
+  <!-- Twitter Card -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Darshan Malhi | Frontend Developer & UI Engineer">
+  <meta property="twitter:description" content="I build modern, interactive, and high-performance web experiences.">
+  <meta property="twitter:image" content="darshan.jpg">
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+
+  <!-- Ambient Glow Blobs -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Interactive Background Canvas Particles -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- 01. PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">
+        DARSHAN<span>.DEV</span>
+      </div>
+      <div class="preloader-number" id="preloader-number">0%</div>
+      <div class="preloader-bar-track">
+        <div class="preloader-bar-fill" id="preloader-bar-fill"></div>
+      </div>
+      <div class="preloader-status">Initializing Experiences...</div>
+    </div>
+  </div>
+
+  <!-- 02. PREMIUM NAVBAR -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo">
+        <div class="brand-icon">D</div>
+        <div class="brand-text">DARSHAN<span>.</span></div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#workflow" class="nav-link">Workflow</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Timeline</a>
+        <a href="#blog" class="nav-link">Articles</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <!-- Dark/Light Theme Switcher -->
+        <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle Theme" aria-label="Toggle Theme">
+          ☀️
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm">
+          <span>Let's Talk</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Open Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <a href="#hero" class="mobile-nav-link active">Home</a>
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#skills" class="mobile-nav-link">Skills</a>
+    <a href="#services" class="mobile-nav-link">Services</a>
+    <a href="#workflow" class="mobile-nav-link">Workflow</a>
+    <a href="#projects" class="mobile-nav-link">Projects</a>
+    <a href="#experience" class="mobile-nav-link">Timeline</a>
+    <a href="#blog" class="mobile-nav-link">Articles</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+    <a href="https://wa.me/923363924510" target="_blank" class="btn btn-primary" rel="noopener">
+      <span>WhatsApp: 03363924510</span>
+    </a>
+  </div>
+
+  <main>
+    <!-- 03. HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <!-- Hero Left Content -->
+        <div class="hero-content-left reveal reveal-left active">
+          <!-- Availability Badge -->
+          <div class="hero-status-badge">
+            <span class="status-dot-pulse"></span>
+            <span>AVAILABLE FOR FREELANCE & FULL-TIME WORK</span>
+          </div>
+
+          <div class="hero-greeting">Hi, I'm</div>
+          <h1 class="hero-name">DARSHAN MALHI <span class="gradient-text">(DASHU)</span></h1>
+
+          <!-- Typewriter Rotating Text -->
+          <div class="hero-role-wrapper">
+            <span id="hero-typewriter-text">Frontend Developer</span>
+            <span class="typewriter-cursor"></span>
+          </div>
+
+          <p class="hero-description">
+            I engineer modern, responsive, and blazing-fast web experiences with semantic HTML5, modern CSS3 glassmorphism, and clean JavaScript ES6+. Zero framework bloat, sub-second load times, and pixel-perfect design fidelity.
+          </p>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://wa.me/923363924510?text=Hi%20Darshan,%20I%20saw%20your%20portfolio%20and%20want%20to%20hire%20you!" target="_blank" class="btn btn-secondary" rel="noopener">
+              <span>WhatsApp Chat</span>
+            </a>
+          </div>
+
+          <!-- Social Hub -->
+          <div class="hero-social-links">
+            <span class="hero-social-label">Connect:</span>
+            <a href="https://github.com/Darshanmalhi59" target="_blank" class="social-pill-link" rel="noopener" title="GitHub">
+              <span>🐙 @Darshanmalhi59</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="social-pill-link" rel="noopener" title="LinkedIn">
+              <span>💼 LinkedIn</span>
+            </a>
+            <a href="https://wa.me/923363924510" target="_blank" class="social-pill-link" rel="noopener" title="WhatsApp">
+              <span>💬 03363924510</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Visual: 3D Code Terminal with Darshan's Profile -->
+        <div class="hero-visual-container reveal reveal-right active">
+          <div class="code-terminal-card tilt-card">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="terminal-dot dot-red"></span>
+                <span class="terminal-dot dot-yellow"></span>
+                <span class="terminal-dot dot-green"></span>
+              </div>
+              <div class="terminal-title">darshan-developer.js</div>
+              <div class="terminal-badge">ES6+ Module</div>
+            </div>
+
+            <div class="terminal-body">
+              <!-- Profile Avatar Header inside Terminal -->
+              <div class="terminal-profile-snippet">
+                <div class="profile-avatar-frame">
+                  <img src="darshan.jpg" alt="Darshan Malhi" class="profile-avatar-img">
+                </div>
+                <div class="profile-snippet-info">
+                  <h4>Darshan Malhi (Dashu Raja)</h4>
+                  <p>@Darshanmalhi59 • Verified Frontend Dev</p>
+                </div>
+              </div>
+
+              <!-- Syntax Highlighted Code -->
+              <div class="terminal-code-block">
+                <span class="code-keyword">const</span> <span class="code-variable">developer</span> = {<br>
+                &nbsp;&nbsp;name: <span class="code-string">"Darshan Malhi (Dashu)"</span>,<br>
+                &nbsp;&nbsp;github: <span class="code-string">"Darshanmalhi59"</span>,<br>
+                &nbsp;&nbsp;specialty: <span class="code-string">"Frontend Architecture & UI/UX"</span>,<br>
+                &nbsp;&nbsp;stack: [<span class="code-string">"HTML5"</span>, <span class="code-string">"CSS3"</span>, <span class="code-string">"JavaScript ES6+"</span>],<br>
+                &nbsp;&nbsp;speedScore: <span class="code-number">99</span>,<br>
+                &nbsp;&nbsp;phone: <span class="code-string">"03363924510"</span>,<br>
+                &nbsp;&nbsp;email: <span class="code-string">"darshanmalhi59@gmail.com"</span><br>
+                };<br><br>
+                <span class="code-comment">// Let's build something extraordinary!</span><br>
+                <span class="code-variable">developer</span>.<span class="code-keyword">buildHighSpeedExperience</span>();
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="hero-floating-pill pill-1">
+            <span>⚡</span>
+            <span>99/100 Google PageSpeed</span>
+          </div>
+          <div class="hero-floating-pill pill-2">
+            <span>🎯</span>
+            <span>100% Mobile Responsive</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. TRUST / SOCIAL PROOF BAR -->
+    <section class="trust-bar-section">
+      <div class="container">
+        <div class="trust-bar-container reveal reveal-up">
+          <div class="trust-stats-grid">
+            <div class="trust-stat-item">
+              <div class="trust-stat-number"><span data-counter="25">25</span>+</div>
+              <div class="trust-stat-label">Projects Completed</div>
+              <div class="trust-stat-desc">Websites, Portals & Web Apps</div>
+            </div>
+            <div class="trust-stat-item">
+              <div class="trust-stat-number"><span data-counter="15">15</span>+</div>
+              <div class="trust-stat-label">Technologies Mastered</div>
+              <div class="trust-stat-desc">Modern Web APIs & CSS Grid</div>
+            </div>
+            <div class="trust-stat-item">
+              <div class="trust-stat-number"><span data-counter="10">10</span>K+</div>
+              <div class="trust-stat-label">Lines of Clean Code</div>
+              <div class="trust-stat-desc">Hand-crafted Semantic Code</div>
+            </div>
+            <div class="trust-stat-item">
+              <div class="trust-stat-number"><span data-counter="100">100</span>%</div>
+              <div class="trust-stat-label">Client Satisfaction</div>
+              <div class="trust-stat-desc">High Speed & Zero Bugs</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. ABOUT SECTION -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Get To Know Me</span>
+          <h2 class="section-title">Bridging <span class="gradient-text">Design & Performance</span></h2>
+          <p class="section-desc">Who I am, what drives my development process, and how I deliver high-impact web products.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Profile Visual -->
+          <div class="about-image-card reveal reveal-left">
+            <div class="about-image-frame">
+              <img src="darshan.jpg" alt="Darshan Malhi Profile" class="about-profile-img">
+            </div>
+            <div class="about-exp-badge">
+              <div class="about-exp-number">2+</div>
+              <div class="about-exp-text">Years of Focused Web Engineering</div>
+            </div>
+          </div>
+
+          <!-- About Details -->
+          <div class="about-content-block reveal reveal-right">
+            <h3>I'm <span class="gradient-text">Darshan Malhi (Dashu Raja)</span></h3>
+            <p class="about-bio-lead">
+              A passionate Frontend Developer & Creative UI Engineer based in Pakistan, building modern, interactive, and high-performance digital experiences.
+            </p>
+            <p class="about-bio-text">
+              My engineering philosophy revolves around three foundational pillars: <strong>Speed, Aesthetics, and Reliability</strong>. Instead of loading websites with heavy, bloated JavaScript bundles that slow down users, I write clean, hand-crafted, semantic HTML5, modern CSS3 layout systems (Grid, Flexbox, Keyframes, Glassmorphism), and pure ES6+ JavaScript. Whether it's converting complex Figma prototypes into pixel-perfect web pages or architecting responsive multi-view web applications, I ensure every line of code serves a clear user-focused purpose.
+            </p>
+
+            <!-- Key Info Matrix -->
+            <div class="about-info-matrix">
+              <div class="info-matrix-item">
+                <span class="info-matrix-icon">📍</span>
+                <div>
+                  <div class="info-matrix-label">Location</div>
+                  <div class="info-matrix-val">Pakistan (UTC+5)</div>
+                </div>
+              </div>
+              <div class="info-matrix-item">
+                <span class="info-matrix-icon">📞</span>
+                <div>
+                  <div class="info-matrix-label">Direct Phone / WhatsApp</div>
+                  <div class="info-matrix-val">03363924510</div>
+                </div>
+              </div>
+              <div class="info-matrix-item">
+                <span class="info-matrix-icon">✉️</span>
+                <div>
+                  <div class="info-matrix-label">Official Email</div>
+                  <div class="info-matrix-val">darshanmalhi59@gmail.com</div>
+                </div>
+              </div>
+              <div class="info-matrix-item">
+                <span class="info-matrix-icon">🐙</span>
+                <div>
+                  <div class="info-matrix-label">GitHub Account</div>
+                  <div class="info-matrix-val text-cyan">Darshanmalhi59</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- About Actions -->
+            <div class="about-action-row">
+              <button class="btn btn-primary" onclick="modalEngine.openCVModal()">
+                <span>View Full CV / Resume</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </button>
+              <a href="https://github.com/Darshanmalhi59" target="_blank" class="btn btn-secondary" rel="noopener">
+                <span>View GitHub Profile</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. SKILLS SECTION WITH FULL DETAILED CONTENT -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Technical Expertise</span>
+          <h2 class="section-title">Core Skills & <span class="gradient-text">Competencies</span></h2>
+          <p class="section-desc">Comprehensive breakdown of technologies I use to build scalable, responsive, and high-performance websites.</p>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="skills-tabs-nav reveal reveal-up">
+          <button class="skill-tab-btn active" data-skill-cat="frontend">Frontend & Markup</button>
+          <button class="skill-tab-btn" data-skill-cat="styling">Styling & Motion</button>
+          <button class="skill-tab-btn" data-skill-cat="tools">Workflow & Performance</button>
+        </div>
+
+        <!-- Skills Grid directly written in HTML -->
+        <div class="skills-grid" id="skills-container">
+          <!-- Skill Card 1: HTML5 -->
+          <div class="skill-card reveal reveal-scale">
+            <div class="skill-header">
+              <div class="skill-title-group">
+                <span class="skill-icon-badge">🌐</span>
+                <div>
+                  <div class="skill-name">HTML5 & Semantic Markup</div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">Structure & Accessibility</div>
+                </div>
+              </div>
+              <div class="skill-percent-label">95%</div>
+            </div>
+            <p class="skill-desc-text">
+              Writing accessible, semantic, and SEO-friendly document structures using HTML5 tags. Ensures flawless browser parsing, screen reader compliance (a11y), and top ranking on Google search algorithms.
+            </p>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-percent="95" style="width: 95%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 2: CSS3 -->
+          <div class="skill-card reveal reveal-scale">
+            <div class="skill-header">
+              <div class="skill-title-group">
+                <span class="skill-icon-badge">🎨</span>
+                <div>
+                  <div class="skill-name">CSS3, Grid & Flexbox Mastery</div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">Modern Layout Architecture</div>
+                </div>
+              </div>
+              <div class="skill-percent-label">92%</div>
+            </div>
+            <p class="skill-desc-text">
+              Expertise in modern CSS layout engines (Flexbox & CSS Grid), fluid typography with <code>clamp()</code>, CSS custom properties (variables), dark/light theming, and responsive design systems.
+            </p>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-percent="92" style="width: 92%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 3: JavaScript ES6+ -->
+          <div class="skill-card reveal reveal-scale">
+            <div class="skill-header">
+              <div class="skill-title-group">
+                <span class="skill-icon-badge">⚡</span>
+                <div>
+                  <div class="skill-name">JavaScript (ES6+ / Modern JS)</div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">Core Logic & Algorithms</div>
+                </div>
+              </div>
+              <div class="skill-percent-label">88%</div>
+            </div>
+            <p class="skill-desc-text">
+              Building dynamic, reactive single-page user experiences using vanilla ES6+ (Async/Await, Fetch API, DOM manipulation, custom event dispatchers, LocalStorage caching, and Canvas particle engines).
+            </p>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-percent="88" style="width: 88%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 4: Responsive Design -->
+          <div class="skill-card reveal reveal-scale">
+            <div class="skill-header">
+              <div class="skill-title-group">
+                <span class="skill-icon-badge">📱</span>
+                <div>
+                  <div class="skill-name">Mobile-First Responsive UI</div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">Adaptive Screen Engineering</div>
+                </div>
+              </div>
+              <div class="skill-percent-label">96%</div>
+            </div>
+            <p class="skill-desc-text">
+              Designing mobile-first architectures tested on 320px smartphones, tablets, laptops, and 4K ultra-wide monitors. Zero horizontal scroll bugs, touch-optimized tap targets, and adaptive image assets.
+            </p>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-percent="96" style="width: 96%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 5: Glassmorphism & UI Aesthetics -->
+          <div class="skill-card reveal reveal-scale">
+            <div class="skill-header">
+              <div class="skill-title-group">
+                <span class="skill-icon-badge">✨</span>
+                <div>
+                  <div class="skill-name">Glassmorphism & Micro-Animations</div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">Motion & UI Trends</div>
+                </div>
+              </div>
+              <div class="skill-percent-label">94%</div>
+            </div>
+            <p class="skill-desc-text">
+              Crafting premium dark UI aesthetics using backdrop-filter blur, luminous gradient borders, soft multi-layered shadows, 3D tilt interactions, and hardware-accelerated 60 FPS transitions.
+            </p>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-percent="94" style="width: 94%;"></div>
+            </div>
+          </div>
+
+          <!-- Skill Card 6: Performance & Web Vitals -->
+          <div class="skill-card reveal reveal-scale">
+            <div class="skill-header">
+              <div class="skill-title-group">
+                <span class="skill-icon-badge">🚀</span>
+                <div>
+                  <div class="skill-name">Web Performance & SEO Optimization</div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">Core Web Vitals & Speed</div>
+                </div>
+              </div>
+              <div class="skill-percent-label">90%</div>
+            </div>
+            <p class="skill-desc-text">
+              Optimizing Core Web Vitals (LCP, FID, CLS) to achieve 95+ Lighthouse scores. Implements lazy-loading, asset minification, critical CSS inlining, schema structured data, and OpenGraph tags.
+            </p>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-percent="90" style="width: 90%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. TECHNOLOGY STACK WALL -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Toolkit</span>
+          <h2 class="section-title">Technology <span class="gradient-text">Arsenal</span></h2>
+          <p class="section-desc">The modern web ecosystem tools I utilize daily to build production-grade web applications.</p>
+        </div>
+
+        <div class="tech-wall-grid" id="tech-wall-container">
+          <div class="tech-item-card reveal reveal-scale" title="HTML5: Semantic, accessible web architecture">
+            <div class="tech-icon-large">🌐</div>
+            <div class="tech-name">HTML5</div>
+            <div class="tech-level-pill">Expert</div>
+          </div>
+          <div class="tech-item-card reveal reveal-scale" title="CSS3: Custom animations, Grid, Flexbox & glassmorphism">
+            <div class="tech-icon-large">🎨</div>
+            <div class="tech-name">CSS3</div>
+            <div class="tech-level-pill">Expert</div>
+          </div>
+          <div class="tech-item-card reveal reveal-scale" title="JavaScript: ES6+, Async, DOM manipulation & algorithms">
+            <div class="tech-icon-large">⚡</div>
+            <div class="tech-name">JavaScript</div>
+            <div class="tech-level-pill">Advanced</div>
+          </div>
+          <div class="tech-item-card reveal reveal-scale" title="Git: Version control, branching & collaboration">
+            <div class="tech-icon-large">🔀</div>
+            <div class="tech-name">Git</div>
+            <div class="tech-level-pill">Advanced</div>
+          </div>
+          <div class="tech-item-card reveal reveal-scale" title="GitHub: Open-source repositories & CI/CD deployment">
+            <div class="tech-icon-large">🐙</div>
+            <div class="tech-name">GitHub</div>
+            <div class="tech-level-pill">Advanced</div>
+          </div>
+          <div class="tech-item-card reveal reveal-scale" title="Figma: UI design, prototyping & pixel-perfect assets">
+            <div class="tech-icon-large">📐</div>
+            <div class="tech-name">Figma</div>
+            <div class="tech-level-pill">Intermediate</div>
+          </div>
+          <div class="tech-item-card reveal reveal-scale" title="VS Code: Advanced extensions, debugging & productivity">
+            <div class="tech-icon-large">💻</div>
+            <div class="tech-name">VS Code</div>
+            <div class="tech-level-pill">Expert</div>
+          </div>
+          <div class="tech-item-card reveal reveal-scale" title="Web APIs: RESTful fetch, JSON, LocalStorage & Canvas">
+            <div class="tech-icon-large">🔌</div>
+            <div class="tech-name">Web APIs</div>
+            <div class="tech-level-pill">Advanced</div>
+          </div>
+          <div class="tech-item-card reveal reveal-scale" title="SEO: Meta tags, schema markup & fast load optimization">
+            <div class="tech-icon-large">🚀</div>
+            <div class="tech-name">SEO</div>
+            <div class="tech-level-pill">Advanced</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08. SERVICES SECTION WITH DEEP DETAILED CONTENT -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">What I Deliver</span>
+          <h2 class="section-title">Services & <span class="gradient-text">Solutions</span></h2>
+          <p class="section-desc">High-value frontend engineering tailored to elevate your business, convert visitors, and deliver unforgettable web experiences.</p>
+        </div>
+
+        <div class="services-grid" id="services-container">
+          <!-- Service 1 -->
+          <div class="service-card reveal reveal-up">
+            <div class="service-icon-box">💻</div>
+            <h3>Custom Web Development</h3>
+            <p>
+              I build bespoke, high-performance websites from the ground up using clean, hand-crafted HTML5, CSS3, and JavaScript. Zero third-party dependency bloat means your website loads in under 1 second, ranks higher on Google, and provides visitors with lightning-fast page transitions.
+            </p>
+            <div class="service-feature-list">
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Custom Architecture & Zero Dependency Bloat</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Semantic HTML5 Structure for SEO</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Sub-Second Google PageSpeed Load Times</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card reveal reveal-up">
+            <div class="service-icon-box">⚡</div>
+            <h3>Frontend Development & State Logic</h3>
+            <p>
+              Crafting interactive single-page interfaces with rich micro-animations, reactive DOM state management, dynamic client-side filtering, form validation wizards, and seamless REST API data integrations that feel as responsive as desktop applications.
+            </p>
+            <div class="service-feature-list">
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Component-Based Modular JavaScript Logic</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Real-Time Async Data Fetching & Web Storage</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Fluid Micro-Interactions & 60 FPS Animations</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card reveal reveal-up">
+            <div class="service-icon-box">🎯</div>
+            <h3>Figma to Pixel-Perfect Code Conversion</h3>
+            <p>
+              Translating UI/UX prototypes from Figma, Adobe XD, or Sketch into pristine, production-ready code with 100% visual fidelity. Every font size, gradient angle, box shadow, and layout spacing token is preserved with exact mathematical precision.
+            </p>
+            <div class="service-feature-list">
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>1:1 Design Precision & Visual Match</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Custom CSS Variables & Design Tokens</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Clean, Readable & Maintainable Markup</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card reveal reveal-up">
+            <div class="service-icon-box">📱</div>
+            <h3>Responsive & Mobile-First Web UI</h3>
+            <p>
+              Over 70% of web traffic originates on mobile devices. I engineer mobile-first responsive interfaces that look astonishing and navigate effortlessly across iPhones, Android phones, iPads, laptops, and large desktop screens without awkward zooming or broken layouts.
+            </p>
+            <div class="service-feature-list">
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Adaptive Layouts for 320px to 4K Displays</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Touch-Friendly Menus, Drawers & Sliders</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Zero Horizontal Overflow & Fluid Typography</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-card reveal reveal-up">
+            <div class="service-icon-box">🚀</div>
+            <h3>Speed & Core Web Vitals Optimization</h3>
+            <p>
+              Is your existing website sluggish and losing potential customers? I audit, refactor, and supercharge website load speeds by removing render-blocking resources, implementing image lazy-loading, compressing assets, and optimizing Core Web Vitals to achieve 95+ PageSpeed scores.
+            </p>
+            <div class="service-feature-list">
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Google Lighthouse 95+ Optimization</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Asset Minification & Lazy-Loading Setup</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Conversion Rate & SEO Boost</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-card reveal reveal-up">
+            <div class="service-icon-box">🛠️</div>
+            <h3>Website Maintenance, Bug Fixes & Upgrades</h3>
+            <p>
+              Ongoing technical support for your digital platforms. From fixing cross-browser styling glitches on Safari and Chrome to integrating dark-mode themes, WhatsApp contact widgets, modal dialogs, and updating content, I keep your website running smoothly 24/7.
+            </p>
+            <div class="service-feature-list">
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Cross-Browser Bug Fixing (Safari, Chrome, Edge)</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Dark / Light Mode Theme Additions</span>
+              </div>
+              <div class="service-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Rapid Response & Direct Communication</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09. WORKFLOW PIPELINE WITH FULL DETAILS -->
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">My Engineering Process</span>
+          <h2 class="section-title">6-Step <span class="gradient-text">Development Workflow</span></h2>
+          <p class="section-desc">How I turn high-level concepts into rock-solid, production-grade web applications with structured precision.</p>
+        </div>
+
+        <div class="workflow-grid" id="workflow-container">
+          <!-- Step 1 -->
+          <div class="workflow-card reveal reveal-up">
+            <div class="workflow-number">01</div>
+            <div class="workflow-title">Discover & Research</div>
+            <div class="workflow-tagline">Understanding the Vision</div>
+            <p>Deep analysis of project objectives, target audience demographics, competitive benchmarks, and performance goals to define a solid technical roadmap.</p>
+            <div class="workflow-detail-tags">
+              <span class="workflow-tag">Client Goals</span>
+              <span class="workflow-tag">User Personas</span>
+              <span class="workflow-tag">Scope Audit</span>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="workflow-card reveal reveal-up">
+            <div class="workflow-number">02</div>
+            <div class="workflow-title">Wireframe & Plan</div>
+            <div class="workflow-tagline">Architecture & Content Flow</div>
+            <p>Mapping out semantic content hierarchy, component trees, navigation flow, and CSS design tokens to ensure a seamless build experience.</p>
+            <div class="workflow-detail-tags">
+              <span class="workflow-tag">Information Architecture</span>
+              <span class="workflow-tag">Layout Wireframes</span>
+              <span class="workflow-tag">State Flow</span>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="workflow-card reveal reveal-up">
+            <div class="workflow-number">03</div>
+            <div class="workflow-title">UI & Visual Design</div>
+            <div class="workflow-tagline">Aesthetics & Glassmorphism</div>
+            <p>Creating dark-mode glassmorphic layouts, curated typography hierarchies, neon accent glow palettes, and interactive micro-animation prototypes.</p>
+            <div class="workflow-detail-tags">
+              <span class="workflow-tag">Glassmorphism</span>
+              <span class="workflow-tag">Fluid Typography</span>
+              <span class="workflow-tag">Micro-Interactions</span>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="workflow-card reveal reveal-up">
+            <div class="workflow-number">04</div>
+            <div class="workflow-title">Code & Development</div>
+            <div class="workflow-tagline">Clean Semantic Execution</div>
+            <p>Writing hand-crafted, modular HTML5, modern CSS3 Flex/Grid, and ES6+ JavaScript. Building zero-dependency components that run at blistering speeds.</p>
+            <div class="workflow-detail-tags">
+              <span class="workflow-tag">Semantic HTML5</span>
+              <span class="workflow-tag">Modern CSS3</span>
+              <span class="workflow-tag">Modular ES6+</span>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="workflow-card reveal reveal-up">
+            <div class="workflow-number">05</div>
+            <div class="workflow-title">Test & Quality Assurance</div>
+            <div class="workflow-tagline">Refining Perfection</div>
+            <p>Rigorous multi-device responsive testing (320px to 4K), cross-browser audits (Chrome, Safari, Firefox, Edge), PageSpeed optimization, and accessibility checks.</p>
+            <div class="workflow-detail-tags">
+              <span class="workflow-tag">Cross-Browser</span>
+              <span class="workflow-tag">Lighthouse 95+</span>
+              <span class="workflow-tag">a11y Standards</span>
+            </div>
+          </div>
+
+          <!-- Step 6 -->
+          <div class="workflow-card reveal reveal-up">
+            <div class="workflow-number">06</div>
+            <div class="workflow-title">Deploy & Launch</div>
+            <div class="workflow-tagline">Taking It Live</div>
+            <p>Deploying to production hosting (GitHub Pages, Netlify, Vercel), configuring custom domains, SSL certificates, XML sitemaps, and ongoing maintenance.</p>
+            <div class="workflow-detail-tags">
+              <span class="workflow-tag">GitHub Deploy</span>
+              <span class="workflow-tag">SSL & Domain</span>
+              <span class="workflow-tag">SEO Indexing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FEATURED PROJECTS WITH RICH CONTENT & DEDICATED IMAGES -->
+    <section class="section section-alt" id="featured-work">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Flagship Implementations</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Case Studies</span></h2>
+          <p class="section-desc">Selected top-tier web applications demonstrating speed, aesthetics, and clean architecture.</p>
+        </div>
+
+        <div class="featured-projects-list" id="featured-projects-container">
+          <!-- Featured Project 1 -->
+          <div class="featured-project-card reveal reveal-up" data-project-id="school-edu-portal">
+            <div class="featured-project-image-box" onclick="modalEngine.openProjectModal('school-edu-portal')">
+              <img src="assets/images/edu-portal.svg" alt="Modern School Educational Portal" class="featured-project-mockup">
+            </div>
+            <div class="featured-project-info">
+              <span class="project-category-badge">Featured Academic Platform</span>
+              <h3 class="featured-project-title">Modern School & College Educational Portal</h3>
+              <p class="featured-project-desc">
+                An all-in-one educational web portal built for academic institutes. Features dynamic admission registration forms with instant client-side validation, live course catalog filters, downloadable syllabi, tuition fee calculators, and an interactive notice board. Replaced a slow WordPress theme, reducing page load times from 5.8s down to 0.6s.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag-pill">HTML5</span>
+                <span class="tech-tag-pill">CSS3 Grid & Flexbox</span>
+                <span class="tech-tag-pill">JavaScript ES6+</span>
+                <span class="tech-tag-pill">LocalStorage API</span>
+                <span class="tech-tag-pill">99/100 PageSpeed</span>
+              </div>
+              <div class="project-action-row">
+                <button class="btn btn-primary btn-sm" onclick="modalEngine.openProjectModal('school-edu-portal')">
+                  <span>View Project Details</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </button>
+                <a href="https://github.com/Darshanmalhi59/portfolio" target="_blank" class="btn btn-secondary btn-sm" rel="noopener">
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured Project 2 -->
+          <div class="featured-project-card reveal reveal-up" data-project-id="lux-agency-landing">
+            <div class="featured-project-image-box" onclick="modalEngine.openProjectModal('lux-agency-landing')">
+              <img src="assets/images/agency-landing.svg" alt="Nexus Digital Creative Agency" class="featured-project-mockup">
+            </div>
+            <div class="featured-project-info">
+              <span class="project-category-badge">Ultra-Premium Landing Page</span>
+              <h3 class="featured-project-title">Nexus Digital - Creative Agency Landing Page</h3>
+              <p class="featured-project-desc">
+                A high-converting agency landing page designed to showcase design portfolios and digital service offerings. Features 3D tilt cards, dark glassmorphic surfaces, animated client milestone counters, interactive service hover reveals, and a streamlined proposal request wizard. Boosted inquiry conversion rates by +42%.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag-pill">Modern CSS3</span>
+                <span class="tech-tag-pill">Canvas Particles</span>
+                <span class="tech-tag-pill">IntersectionObserver</span>
+                <span class="tech-tag-pill">3D Transforms</span>
+                <span class="tech-tag-pill">60 FPS Motion</span>
+              </div>
+              <div class="project-action-row">
+                <button class="btn btn-primary btn-sm" onclick="modalEngine.openProjectModal('lux-agency-landing')">
+                  <span>View Project Details</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </button>
+                <a href="https://github.com/Darshanmalhi59/portfolio" target="_blank" class="btn btn-secondary btn-sm" rel="noopener">
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured Project 3 -->
+          <div class="featured-project-card reveal reveal-up" data-project-id="crypto-finance-dashboard">
+            <div class="featured-project-image-box" onclick="modalEngine.openProjectModal('crypto-finance-dashboard')">
+              <img src="assets/images/crypto-dashboard.svg" alt="PulseFin Real-Time Dashboard" class="featured-project-mockup">
+            </div>
+            <div class="featured-project-info">
+              <span class="project-category-badge">Interactive Web Application</span>
+              <h3 class="featured-project-title">PulseFin - Real-Time Crypto & Stock Dashboard</h3>
+              <p class="featured-project-desc">
+                An advanced single-page finance dashboard with simulated real-time market data tickers, custom Canvas line charts (rendered in pure JS without 200KB third-party charting libraries), watchlist manager with LocalStorage persistence, and quick currency conversions. Bundled at less than 25KB total asset size.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag-pill">JavaScript ES6+</span>
+                <span class="tech-tag-pill">HTML5 Canvas Charts</span>
+                <span class="tech-tag-pill">Web Storage API</span>
+                <span class="tech-tag-pill">Glassmorphism</span>
+                <span class="tech-tag-pill">&lt; 25KB Size</span>
+              </div>
+              <div class="project-action-row">
+                <button class="btn btn-primary btn-sm" onclick="modalEngine.openProjectModal('crypto-finance-dashboard')">
+                  <span>View Project Details</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </button>
+                <a href="https://github.com/Darshanmalhi59/portfolio" target="_blank" class="btn btn-secondary btn-sm" rel="noopener">
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. ALL PROJECTS & FILTER GALLERY WITH REAL IMAGES -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Complete Portfolio Gallery</span>
+          <h2 class="section-title">All Web <span class="gradient-text">Creations</span></h2>
+          <p class="section-desc">Explore projects across websites, landing pages, interactive JavaScript apps, UI kits, and experimental web radar interfaces.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="project-filters-nav reveal reveal-up">
+          <button class="filter-btn active" data-filter="all">ALL</button>
+          <button class="filter-btn" data-filter="websites">WEBSITES</button>
+          <button class="filter-btn" data-filter="landing-pages">LANDING PAGES</button>
+          <button class="filter-btn" data-filter="javascript">JAVASCRIPT</button>
+          <button class="filter-btn" data-filter="ui">UI & SYSTEMS</button>
+          <button class="filter-btn" data-filter="experiments">EXPERIMENTS</button>
+        </div>
+
+        <!-- All Projects Grid with Full HTML Cards & Real Images -->
+        <div class="all-projects-grid" id="all-projects-container">
+          <!-- Project Card 1: School Portal -->
+          <div class="project-card-item reveal reveal-scale" data-category="websites" data-project-id="school-edu-portal">
+            <div class="project-card-thumb" onclick="modalEngine.openProjectModal('school-edu-portal')">
+              <img src="assets/images/edu-portal.svg" alt="School Educational Portal" class="project-card-img">
+              <div class="project-card-overlay">
+                <button class="btn btn-primary btn-sm">Explore Details</button>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-category-badge" style="width: fit-content;">WEBSITES</span>
+              <h4 class="project-card-title">Modern School Educational Portal</h4>
+              <p class="project-card-desc">Academic web portal with admission forms, course portals, fee calculators, and dynamic notice boards with sub-second speeds.</p>
+              <div class="project-tech-tags">
+                <span class="tech-tag-pill">HTML5</span>
+                <span class="tech-tag-pill">CSS3 Grid</span>
+                <span class="tech-tag-pill">JavaScript ES6</span>
+              </div>
+              <div class="project-card-footer">
+                <button class="btn btn-secondary btn-sm" onclick="modalEngine.openProjectModal('school-edu-portal')">Case Study</button>
+                <button class="copy-btn" onclick="modalEngine.openProjectModal('school-edu-portal')">🔍 Full Specs</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2: Agency Landing -->
+          <div class="project-card-item reveal reveal-scale" data-category="landing-pages" data-project-id="lux-agency-landing">
+            <div class="project-card-thumb" onclick="modalEngine.openProjectModal('lux-agency-landing')">
+              <img src="assets/images/agency-landing.svg" alt="Nexus Digital Agency" class="project-card-img">
+              <div class="project-card-overlay">
+                <button class="btn btn-primary btn-sm">Explore Details</button>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-category-badge" style="width: fit-content;">LANDING PAGES</span>
+              <h4 class="project-card-title">Nexus Digital Agency Page</h4>
+              <p class="project-card-desc">Futuristic agency landing page with 3D tilt cards, dark glassmorphism, glowing borders, and proposal submission wizard.</p>
+              <div class="project-tech-tags">
+                <span class="tech-tag-pill">Modern CSS</span>
+                <span class="tech-tag-pill">Canvas Particle</span>
+                <span class="tech-tag-pill">3D Transforms</span>
+              </div>
+              <div class="project-card-footer">
+                <button class="btn btn-secondary btn-sm" onclick="modalEngine.openProjectModal('lux-agency-landing')">Case Study</button>
+                <button class="copy-btn" onclick="modalEngine.openProjectModal('lux-agency-landing')">🔍 Full Specs</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3: PulseFin Dashboard -->
+          <div class="project-card-item reveal reveal-scale" data-category="javascript" data-project-id="crypto-finance-dashboard">
+            <div class="project-card-thumb" onclick="modalEngine.openProjectModal('crypto-finance-dashboard')">
+              <img src="assets/images/crypto-dashboard.svg" alt="PulseFin Dashboard" class="project-card-img">
+              <div class="project-card-overlay">
+                <button class="btn btn-primary btn-sm">Explore Details</button>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-category-badge" style="width: fit-content;">JAVASCRIPT</span>
+              <h4 class="project-card-title">PulseFin - Real-Time Dashboard</h4>
+              <p class="project-card-desc">Interactive crypto & stock analytics dashboard with simulated real-time feeds, canvas charts, and watchlist memory.</p>
+              <div class="project-tech-tags">
+                <span class="tech-tag-pill">JavaScript ES6+</span>
+                <span class="tech-tag-pill">Canvas Charts</span>
+                <span class="tech-tag-pill">LocalStorage</span>
+              </div>
+              <div class="project-card-footer">
+                <button class="btn btn-secondary btn-sm" onclick="modalEngine.openProjectModal('crypto-finance-dashboard')">Case Study</button>
+                <button class="copy-btn" onclick="modalEngine.openProjectModal('crypto-finance-dashboard')">🔍 Full Specs</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 4: Restaurant Hub -->
+          <div class="project-card-item reveal reveal-scale" data-category="websites" data-project-id="foodie-restaurant-hub">
+            <div class="project-card-thumb" onclick="modalEngine.openProjectModal('foodie-restaurant-hub')">
+              <img src="assets/images/restaurant.svg" alt="Gourmet Haven Luxury Dining" class="project-card-img">
+              <div class="project-card-overlay">
+                <button class="btn btn-primary btn-sm">Explore Details</button>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-category-badge" style="width: fit-content;">WEBSITES</span>
+              <h4 class="project-card-title">Gourmet Haven - Luxury Dining Web App</h4>
+              <p class="project-card-desc">Interactive culinary website with dietary menu filtering, real-time table booking slot calendar, and client review carousels.</p>
+              <div class="project-tech-tags">
+                <span class="tech-tag-pill">HTML5</span>
+                <span class="tech-tag-pill">Flexbox</span>
+                <span class="tech-tag-pill">Modal Validation</span>
+              </div>
+              <div class="project-card-footer">
+                <button class="btn btn-secondary btn-sm" onclick="modalEngine.openProjectModal('foodie-restaurant-hub')">Case Study</button>
+                <button class="copy-btn" onclick="modalEngine.openProjectModal('foodie-restaurant-hub')">🔍 Full Specs</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 5: KanbanFlow -->
+          <div class="project-card-item reveal reveal-scale" data-category="javascript" data-project-id="taskmaster-kanban-board">
+            <div class="project-card-thumb" onclick="modalEngine.openProjectModal('taskmaster-kanban-board')">
+              <img src="assets/images/kanban.svg" alt="KanbanFlow Task Board" class="project-card-img">
+              <div class="project-card-overlay">
+                <button class="btn btn-primary btn-sm">Explore Details</button>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-category-badge" style="width: fit-content;">JAVASCRIPT</span>
+              <h4 class="project-card-title">KanbanFlow - Drag & Drop Suite</h4>
+              <p class="project-card-desc">Trello-inspired task productivity board utilizing native HTML5 Drag and Drop API with priority tags and auto-save persistence.</p>
+              <div class="project-tech-tags">
+                <span class="tech-tag-pill">Drag & Drop API</span>
+                <span class="tech-tag-pill">JSON State</span>
+                <span class="tech-tag-pill">ES6 Modules</span>
+              </div>
+              <div class="project-card-footer">
+                <button class="btn btn-secondary btn-sm" onclick="modalEngine.openProjectModal('taskmaster-kanban-board')">Case Study</button>
+                <button class="copy-btn" onclick="modalEngine.openProjectModal('taskmaster-kanban-board')">🔍 Full Specs</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 6: Aura Audio -->
+          <div class="project-card-item reveal reveal-scale" data-category="landing-pages" data-project-id="e-commerce-product-showcase">
+            <div class="project-card-thumb" onclick="modalEngine.openProjectModal('e-commerce-product-showcase')">
+              <img src="assets/images/audio-product.svg" alt="Aura Audio 360" class="project-card-img">
+              <div class="project-card-overlay">
+                <button class="btn btn-primary btn-sm">Explore Details</button>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-category-badge" style="width: fit-content;">LANDING PAGES</span>
+              <h4 class="project-card-title">Aura Audio - 360° Product Showcase</h4>
+              <p class="project-card-desc">Luxury consumer hardware landing page with interactive color swatches, 360° rotator simulation, and audio preview player.</p>
+              <div class="project-tech-tags">
+                <span class="tech-tag-pill">Audio API</span>
+                <span class="tech-tag-pill">CSS 3D</span>
+                <span class="tech-tag-pill">Interactive Swatches</span>
+              </div>
+              <div class="project-card-footer">
+                <button class="btn btn-secondary btn-sm" onclick="modalEngine.openProjectModal('e-commerce-product-showcase')">Case Study</button>
+                <button class="copy-btn" onclick="modalEngine.openProjectModal('e-commerce-product-showcase')">🔍 Full Specs</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 7: Weather Radar -->
+          <div class="project-card-item reveal reveal-scale" data-category="experiments" data-project-id="weather-forecast-pro">
+            <div class="project-card-thumb" onclick="modalEngine.openProjectModal('weather-forecast-pro')">
+              <img src="assets/images/weather-radar.svg" alt="SkyCast Weather Radar" class="project-card-img">
+              <div class="project-card-overlay">
+                <button class="btn btn-primary btn-sm">Explore Details</button>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-category-badge" style="width: fit-content;">EXPERIMENTS</span>
+              <h4 class="project-card-title">SkyCast - Atmospheric Weather Radar</h4>
+              <p class="project-card-desc">Experiential weather dashboard with real-time particle rain and blizzard canvas physics reacting to city weather conditions.</p>
+              <div class="project-tech-tags">
+                <span class="tech-tag-pill">Canvas Physics</span>
+                <span class="tech-tag-pill">Weather API</span>
+                <span class="tech-tag-pill">Theme Engine</span>
+              </div>
+              <div class="project-card-footer">
+                <button class="btn btn-secondary btn-sm" onclick="modalEngine.openProjectModal('weather-forecast-pro')">Case Study</button>
+                <button class="copy-btn" onclick="modalEngine.openProjectModal('weather-forecast-pro')">🔍 Full Specs</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 8: Nova Glass UI -->
+          <div class="project-card-item reveal reveal-scale" data-category="ui" data-project-id="glassmorphism-ui-kit">
+            <div class="project-card-thumb" onclick="modalEngine.openProjectModal('glassmorphism-ui-kit')">
+              <img src="assets/images/ui-kit.svg" alt="Nova Glass UI Kit" class="project-card-img">
+              <div class="project-card-overlay">
+                <button class="btn btn-primary btn-sm">Explore Details</button>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <span class="project-category-badge" style="width: fit-content;">UI & SYSTEMS</span>
+              <h4 class="project-card-title">Nova Glass UI - Design System</h4>
+              <p class="project-card-desc">A complete collection of 20+ copy-ready glassmorphic UI components, glowing borders, modal dialogs, and switches.</p>
+              <div class="project-tech-tags">
+                <span class="tech-tag-pill">Backdrop-Filter</span>
+                <span class="tech-tag-pill">CSS Custom Tokens</span>
+                <span class="tech-tag-pill">WCAG AA</span>
+              </div>
+              <div class="project-card-footer">
+                <button class="btn btn-secondary btn-sm" onclick="modalEngine.openProjectModal('glassmorphism-ui-kit')">Case Study</button>
+                <button class="copy-btn" onclick="modalEngine.openProjectModal('glassmorphism-ui-kit')">🔍 Full Specs</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. CASE STUDY SECTION WITH IN-DEPTH METRICS -->
+    <section class="section section-alt" id="case-study">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Deep Dive</span>
+          <h2 class="section-title">Architectural <span class="gradient-text">Case Study</span></h2>
+          <p class="section-desc">How I solved real-world frontend performance bottlenecks and delivered measurable business results.</p>
+        </div>
+
+        <div class="case-study-box reveal reveal-up">
+          <div class="case-study-header">
+            <h3 class="case-study-title">Educational Institute Portal Re-Architecture</h3>
+            <p class="case-study-subtitle">From 5.8s slow WordPress legacy to 0.6s sub-second Vanilla web portal</p>
+          </div>
+
+          <div class="case-study-grid">
+            <div class="case-block">
+              <h4><span>⚠️</span> The Problem</h4>
+              <p>The academic institution suffered from a bloated WordPress installation with 40+ plugins, resulting in 5.8s load times on mobile 4G, broken mobile viewports, and high abandonment on admission forms.</p>
+            </div>
+            <div class="case-block">
+              <h4><span>🔍</span> Engineering Research</h4>
+              <p>Audited traffic telemetry and revealed that 84% of students and parents accessed the portal via mid-range smartphones. Eliminating heavy runtime bundles was paramount to usability.</p>
+            </div>
+            <div class="case-block">
+              <h4><span>💡</span> The Solution</h4>
+              <p>Re-engineered the entire portal in pure HTML5, CSS Grid, and modular ES6+ JavaScript. Added instant client-side course search, progressive admission wizards, and zero-dependency local storage caching.</p>
+            </div>
+          </div>
+
+          <!-- Metrics Row -->
+          <div class="case-metrics-row">
+            <div class="metric-card">
+              <div class="metric-label">PAGE LOAD TIME</div>
+              <div class="metric-value">0.6s</div>
+              <div class="metric-badge">↓ 89% Faster</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">LIGHTHOUSE SCORE</div>
+              <div class="metric-value">99/100</div>
+              <div class="metric-badge">↑ 160% Boost</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">MOBILE RESPONSIVENESS</div>
+              <div class="metric-value">100%</div>
+              <div class="metric-badge">Pixel-Perfect on 320px+</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-label">ADMISSION CONVERSION</div>
+              <div class="metric-value">+65%</div>
+              <div class="metric-badge">Increase in Submissions</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. EXPERIENCE & EDUCATION TIMELINES WITH FULL DETAILS -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Journey & Milestones</span>
+          <h2 class="section-title">Experience & <span class="gradient-text">Education</span></h2>
+          <p class="section-desc">My professional trajectory, client collaborations, and academic dedication to web engineering.</p>
+        </div>
+
+        <div class="timeline-section-grid">
+          <!-- Experience Column -->
+          <div class="timeline-column reveal reveal-left">
+            <h3><span>💼</span> Professional Experience</h3>
+            <div class="vertical-timeline">
+              <!-- Job 1 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <span class="timeline-date-tag">2025 - PRESENT</span>
+                  <h4 class="timeline-role">Lead Frontend Developer & UI Specialist</h4>
+                  <div class="timeline-company">Freelance & Client Projects (Worldwide)</div>
+                  <p class="timeline-desc">
+                    Engineering custom high-performance web applications, landing pages, and interactive UI systems for global clients. Specializing in converting complex Figma prototypes into pristine code, implementing glassmorphic dark-mode systems, and optimizing Core Web Vitals to score 95+ on PageSpeed.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Job 2 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <span class="timeline-date-tag">2024 - 2025</span>
+                  <h4 class="timeline-role">Junior Web Developer & Designer</h4>
+                  <div class="timeline-company">Tech Initiatives & Project Labs</div>
+                  <p class="timeline-desc">
+                    Developed responsive web interfaces, coded interactive components (sliders, modal managers, form validation wizards), refactored legacy codebases for cross-browser compatibility, and maintained Git/GitHub version control workflows.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Job 3 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <span class="timeline-date-tag">2024</span>
+                  <h4 class="timeline-role">Self-Directed Frontend Mastery</h4>
+                  <div class="timeline-company">Open Source & Coding Labs</div>
+                  <p class="timeline-desc">
+                    Completed intensive hands-on practical curriculum in modern web fundamentals. Built 20+ web applications, mastering DOM manipulation, CSS Grid, Flexbox, Canvas physics, and JavaScript algorithms.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Column -->
+          <div class="timeline-column reveal reveal-right">
+            <h3><span>🎓</span> Academic & Self Learning</h3>
+            <div class="vertical-timeline">
+              <!-- Edu 1 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <span class="timeline-date-tag">2025 - 2027</span>
+                  <h4 class="timeline-role">Intermediate (Pre-Engineering)</h4>
+                  <div class="timeline-company">Higher Secondary Academic Institution</div>
+                  <p class="timeline-desc">
+                    Studying advanced mathematics, physics, and computational logic, building analytical problem-solving skills that directly enhance web software engineering and algorithmic performance.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Edu 2 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                  <span class="timeline-date-tag">2024 - PRESENT</span>
+                  <h4 class="timeline-role">Advanced Web & Frontend Engineering Mastery</h4>
+                  <div class="timeline-company">Self-Directed Practical Curriculum</div>
+                  <p class="timeline-desc">
+                    Mastered modern ECMAScript standards, accessible HTML5 semantics (a11y), responsive glassmorphism UI, WCAG AA compliance, and web performance optimization.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. CERTIFICATIONS & ACHIEVEMENTS WITH VISUAL BADGES -->
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Credentials</span>
+          <h2 class="section-title">Certifications & <span class="gradient-text">Achievements</span></h2>
+          <p class="section-desc">Verified credentials and key milestones earned in web development.</p>
+        </div>
+
+        <div class="certs-grid" id="certs-container">
+          <div class="cert-card reveal reveal-up">
+            <img src="assets/certificates/cert-frontend.svg" alt="Certified Frontend Web Developer" style="width: 100%; border-radius: 10px; margin-bottom: 1.2rem; border: 1px solid var(--border-glass);">
+            <div class="cert-top-row">
+              <div class="cert-icon-frame">🏆</div>
+              <span class="cert-badge">Verified Expert</span>
+            </div>
+            <h4 class="cert-title">Certified Frontend Web Developer</h4>
+            <div class="cert-issuer">Professional Web Development Institute • 2025</div>
+            <p>Comprehensive verification of advanced HTML5, modern CSS3 layout systems, responsive UI patterns, and ES6+ programming.</p>
+            <button class="btn btn-secondary btn-sm" style="align-self: flex-start;" onclick="modalEngine.openCertModal('cert-frontend-specialist')">
+              <span>View Full Certificate</span>
+            </button>
+          </div>
+
+          <div class="cert-card reveal reveal-up">
+            <img src="assets/certificates/cert-javascript.svg" alt="JavaScript ES6+ & DOM Architecture" style="width: 100%; border-radius: 10px; margin-bottom: 1.2rem; border: 1px solid var(--border-glass);">
+            <div class="cert-top-row">
+              <div class="cert-icon-frame">⚡</div>
+              <span class="cert-badge">Honors</span>
+            </div>
+            <h4 class="cert-title">JavaScript ES6+ & DOM Architecture</h4>
+            <div class="cert-issuer">Advanced Coding Academy • 2025</div>
+            <p>Validated expertise in asynchronous JavaScript, Fetch API, DOM manipulation, custom event systems, and performance tuning.</p>
+            <button class="btn btn-secondary btn-sm" style="align-self: flex-start;" onclick="modalEngine.openCertModal('cert-js-algorithms')">
+              <span>View Full Certificate</span>
+            </button>
+          </div>
+
+          <div class="cert-card reveal reveal-up">
+            <img src="assets/certificates/cert-responsive.svg" alt="Responsive Web Design & Glassmorphism" style="width: 100%; border-radius: 10px; margin-bottom: 1.2rem; border: 1px solid var(--border-glass);">
+            <div class="cert-top-row">
+              <div class="cert-icon-frame">🎨</div>
+              <span class="cert-badge">Distinction</span>
+            </div>
+            <h4 class="cert-title">Responsive Web Design & Glassmorphism</h4>
+            <div class="cert-issuer">UI/UX Standards Council • 2024</div>
+            <p>Certification covering CSS Grid, Flexbox, media query strategies, mobile-first design, and modern dark-mode glassmorphic aesthetics.</p>
+            <button class="btn btn-secondary btn-sm" style="align-self: flex-start;" onclick="modalEngine.openCertModal('cert-responsive-ui')">
+              <span>View Full Certificate</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Achievements -->
+        <div class="achievements-grid" id="achievements-container">
+          <div class="achievement-card reveal reveal-scale">
+            <div class="achievement-icon">🏆</div>
+            <h4 class="achievement-title">Top Frontend Developer Project</h4>
+            <p class="achievement-desc">Recognized for building educational and agency web platforms with sub-second load times.</p>
+          </div>
+          <div class="achievement-card reveal reveal-scale">
+            <div class="achievement-icon">⭐</div>
+            <h4 class="achievement-title">25+ Deployed Web Projects</h4>
+            <p class="achievement-desc">Delivered responsive web applications with 100% positive client feedback and high accessibility ratings.</p>
+          </div>
+          <div class="achievement-card reveal reveal-scale">
+            <div class="achievement-icon">💻</div>
+            <h4 class="achievement-title">10K+ Lines of Hand-Crafted Code</h4>
+            <p class="achievement-desc">Engineered clean, modular, semantic code with zero framework bloat and strict adherence to modern standards.</p>
+          </div>
+          <div class="achievement-card reveal reveal-scale">
+            <div class="achievement-icon">📜</div>
+            <h4 class="achievement-title">Multiple Verified Certifications</h4>
+            <p class="achievement-desc">Earned distinguished credentials in Frontend Development, JavaScript Architecture, and Modern Responsive UI.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. TESTIMONIALS SLIDER -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Client Feedback</span>
+          <h2 class="section-title">What Clients <span class="gradient-text">Say</span></h2>
+          <p class="section-desc">Reviews from collaborators and clients on delivery speed, quality, and communication.</p>
+        </div>
+
+        <div class="testimonials-wrapper reveal reveal-up">
+          <div class="testimonial-track" id="testimonial-track">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-quote-icon">“</div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-quote-text">"Darshan is an exceptional frontend developer! He converted our complex Figma designs into a blazing fast, pixel-perfect website within days. His attention to micro-animations and mobile responsiveness blew our team away."</p>
+                <div class="testimonial-author-group">
+                  <div class="testimonial-avatar">AR</div>
+                  <div>
+                    <div class="testimonial-author-name">Ahmed R.</div>
+                    <div class="testimonial-author-role">Founder & Creative Director, Nexus Digital Agency</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Controls -->
+          <div class="testimonial-controls">
+            <button class="testimonial-btn" id="testimonial-prev" aria-label="Previous Slide">‹</button>
+            <div class="testimonial-dots-nav" id="testimonial-dots"></div>
+            <button class="testimonial-btn" id="testimonial-next" aria-label="Next Slide">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16. GITHUB ACTIVITY -->
+    <section class="section section-alt" id="github">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Open Source Hub</span>
+          <h2 class="section-title">GitHub <span class="gradient-text">Activity</span></h2>
+          <p class="section-desc">Public code repositories and language breakdown on @Darshanmalhi59.</p>
+        </div>
+
+        <div class="github-dashboard-card reveal reveal-up">
+          <div class="github-header-row">
+            <div class="github-user-badge">
+              <div class="github-user-icon">🐙</div>
+              <div>
+                <h4 style="font-size: 1.3rem;">@Darshanmalhi59</h4>
+                <p style="font-size: 0.88rem; color: var(--cyan-400); font-family: var(--font-mono);">840+ Contributions in the last year</p>
+              </div>
+            </div>
+            <a href="https://github.com/Darshanmalhi59/portfolio" target="_blank" class="btn btn-secondary btn-sm" rel="noopener">
+              <span>View Portfolio Repository</span>
+            </a>
+          </div>
+
+          <!-- Repos Grid -->
+          <div class="github-repos-grid" id="github-repos-container"></div>
+
+          <!-- Language Distribution -->
+          <div class="github-lang-breakdown">
+            <div style="font-size: 0.92rem; font-weight: 600; margin-bottom: 0.2rem;">Top Languages Distribution</div>
+            <div class="lang-progress-multi" id="github-lang-bar"></div>
+            <div class="lang-legend-row" id="github-lang-legend"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 17. BLOG / ARTICLES WITH FULL SUMMARIES -->
+    <section class="section" id="blog">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Articles & Insights</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Writings</span></h2>
+          <p class="section-desc">Practical insights on modern CSS, performance engineering, and frontend best practices.</p>
+        </div>
+
+        <div class="blog-grid" id="blog-container">
+          <!-- Article 1 -->
+          <div class="blog-card reveal reveal-up">
+            <div class="blog-meta-row">
+              <span class="blog-category-tag">CSS & UI</span>
+              <span class="blog-read-time">August 2026 • 5 min read</span>
+            </div>
+            <h3 class="blog-card-title">Mastering Modern CSS: Glassmorphism, Gradients & 3D Depth</h3>
+            <p class="blog-card-excerpt">
+              Explore how to create deep, frosted glass aesthetic UI cards with subtle glowing borders, multi-stop radial gradients, and hardware-accelerated 3D hover effects without slowing down mobile GPUs.
+            </p>
+            <a href="javascript:void(0)" class="blog-read-link" onclick="modalEngine.openBlogModal('mastering-modern-css-glassmorphism')">
+              <span>Read Full Article</span>
+              <span>→</span>
+            </a>
+          </div>
+
+          <!-- Article 2 -->
+          <div class="blog-card reveal reveal-up">
+            <div class="blog-meta-row">
+              <span class="blog-category-tag">JavaScript</span>
+              <span class="blog-read-time">July 2026 • 6 min read</span>
+            </div>
+            <h3 class="blog-card-title">Building Fast, Zero-Dependency JavaScript Web Apps</h3>
+            <p class="blog-card-excerpt">
+              Why building with pure HTML5, CSS3, and ES6+ JS provides unbeatable speed, zero security vulnerabilities, sub-second parsing, and consistent 100/100 Google Lighthouse scores.
+            </p>
+            <a href="javascript:void(0)" class="blog-read-link" onclick="modalEngine.openBlogModal('building-zero-dependency-web-apps')">
+              <span>Read Full Article</span>
+              <span>→</span>
+            </a>
+          </div>
+
+          <!-- Article 3 -->
+          <div class="blog-card reveal reveal-up">
+            <div class="blog-meta-row">
+              <span class="blog-category-tag">Workflow</span>
+              <span class="blog-read-time">June 2026 • 4 min read</span>
+            </div>
+            <h3 class="blog-card-title">From Figma to Pixel-Perfect Code: A Developer's Guide</h3>
+            <p class="blog-card-excerpt">
+              A practical step-by-step workflow for extracting Figma design tokens into clean, scalable CSS custom variables, fluid clamp typography, and semantic HTML responsive layouts.
+            </p>
+            <a href="javascript:void(0)" class="blog-read-link" onclick="modalEngine.openBlogModal('figma-to-pixel-perfect-code-guide')">
+              <span>Read Full Article</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 18. FAQ ACCORDION -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Got Questions?</span>
+          <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+          <p class="section-desc">Quick answers regarding project scopes, turnaround time, workflow, and technologies.</p>
+        </div>
+
+        <div class="faq-accordion-list" id="faq-container">
+          <!-- FAQ 1 -->
+          <div class="faq-item reveal reveal-up">
+            <button class="faq-question-btn">
+              <span>What technologies do you specialize in?</span>
+              <div class="faq-icon-indicator">+</div>
+            </button>
+            <div class="faq-answer-pane">
+              <p>I specialize in modern Vanilla web technologies: semantic HTML5, advanced CSS3 (Grid, Flexbox, Keyframe Animations, Glassmorphism), and modern ES6+ JavaScript. I also work with Git, GitHub, Figma-to-code conversion, Web APIs, and Core Web Vitals optimization.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item reveal reveal-up">
+            <button class="faq-question-btn">
+              <span>Do you build 100% responsive and mobile-friendly websites?</span>
+              <div class="faq-icon-indicator">+</div>
+            </button>
+            <div class="faq-answer-pane">
+              <p>Yes, absolutely! Every website I develop is built mobile-first. I rigorously test across all screen sizes (320px smartphones, tablets, laptops, and ultra-wide desktops) to ensure flawless layout, touch-friendly navigation, and zero horizontal scroll.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item reveal reveal-up">
+            <button class="faq-question-btn">
+              <span>Can you convert my Figma, Adobe XD, or Sketch design into clean code?</span>
+              <div class="faq-icon-indicator">+</div>
+            </button>
+            <div class="faq-answer-pane">
+              <p>Yes! I specialize in pixel-perfect design-to-code conversions. I inspect all spacing, typography, colors, and interactive states to produce clean, semantic, and easily maintainable HTML/CSS/JS with 1:1 visual fidelity.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item reveal reveal-up">
+            <button class="faq-question-btn">
+              <span>How do you guarantee fast website loading speeds?</span>
+              <div class="faq-icon-indicator">+</div>
+            </button>
+            <div class="faq-answer-pane">
+              <p>I write clean, hand-crafted code without unnecessary third-party bloat. I implement modern performance techniques including image lazy-loading, WebP format usage, CSS hardware acceleration, script deferral, and optimized asset delivery to target 95+ Google Lighthouse scores.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item reveal reveal-up">
+            <button class="faq-question-btn">
+              <span>How can we start a project and what is your turnaround time?</span>
+              <div class="faq-icon-indicator">+</div>
+            </button>
+            <div class="faq-answer-pane">
+              <p>You can reach out directly via WhatsApp at 03363924510 or email me at darshanmalhi59@gmail.com. Landing pages are typically delivered in 3–5 days and full multi-page websites in 7–14 days.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 19. FINAL HIGH-IMPACT CTA BANNER -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner-card reveal reveal-scale">
+          <span class="section-badge">Start Your Next Venture</span>
+          <h2 class="cta-title">Have a Project <span class="gradient-text">in Mind?</span></h2>
+          <p class="cta-subtitle">Let's create something modern, responsive, and visually unforgettable together. Available for freelance contracts and full-time engineering roles.</p>
+          <a href="https://wa.me/923363924510?text=Hi%20Darshan,%20let's%20start%20a%20project!" target="_blank" class="btn btn-primary btn-lg" rel="noopener">
+            <span>Start a Project via WhatsApp</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 20. CONTACT SECTION WITH DIRECT BACKEND & CHANNELS -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-badge">Let's Connect</span>
+          <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+          <p class="section-desc">Have a project, job opportunity, or want to discuss frontend ideas? Reach out directly via WhatsApp, phone, or email.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Contact Info -->
+          <div class="contact-info-column reveal reveal-left">
+            <div class="contact-direct-card">
+              <h3 style="font-size: 1.45rem; margin-bottom: 0.4rem;">Direct Channels</h3>
+              <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1.4rem;">
+                I typically respond within 1 hour during business hours.
+              </p>
+              
+              <!-- WhatsApp Channel -->
+              <div class="contact-channel-item">
+                <div class="channel-left-group">
+                  <div class="channel-icon">💬</div>
+                  <div>
+                    <div class="channel-label">WhatsApp (Fastest Response)</div>
+                    <div class="channel-val">03363924510</div>
+                  </div>
+                </div>
+                <a href="https://wa.me/923363924510?text=Hi%20Darshan,%20I%20would%20like%20to%20discuss%20a%20project!" target="_blank" class="btn btn-primary btn-sm" rel="noopener">
+                  <span>Chat Now</span>
+                </a>
+              </div>
+
+              <!-- Phone Channel -->
+              <div class="contact-channel-item">
+                <div class="channel-left-group">
+                  <div class="channel-icon">📞</div>
+                  <div>
+                    <div class="channel-label">Phone Call</div>
+                    <div class="channel-val">03363924510</div>
+                  </div>
+                </div>
+                <button class="copy-btn" data-copy="03363924510">Copy Number</button>
+              </div>
+
+              <!-- Email Channel -->
+              <div class="contact-channel-item">
+                <div class="channel-left-group">
+                  <div class="channel-icon">✉️</div>
+                  <div>
+                    <div class="channel-label">Direct Email</div>
+                    <div class="channel-val">darshanmalhi59@gmail.com</div>
+                  </div>
+                </div>
+                <button class="copy-btn" data-copy="darshanmalhi59@gmail.com">Copy Email</button>
+              </div>
+
+              <!-- Location -->
+              <div class="contact-channel-item">
+                <div class="channel-left-group">
+                  <div class="channel-icon">📍</div>
+                  <div>
+                    <div class="channel-label">Location & Timezone</div>
+                    <div class="channel-val">Pakistan (PKT / UTC+5)</div>
+                  </div>
+                </div>
+                <span class="cert-badge">Open Worldwide</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Form with FormSubmit Backend -->
+          <div class="contact-form-card reveal reveal-right">
+            <h3 style="font-size: 1.45rem; margin-bottom: 0.5rem;">Send a Message</h3>
+            <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">Emails are sent directly to <strong>darshanmalhi59@gmail.com</strong>.</p>
+
+            <form id="contact-form">
+              <div class="form-group-row">
+                <div class="form-field">
+                  <label class="form-label" for="form-name">Your Name *</label>
+                  <input type="text" id="form-name" name="name" class="form-input" placeholder="e.g. Ali Ahmed" required>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="form-email">Your Email *</label>
+                  <input type="email" id="form-email" name="email" class="form-input" placeholder="e.g. ali@example.com" required>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="form-subject">Subject / Project Scope</label>
+                <input type="text" id="form-subject" name="subject" class="form-input" placeholder="e.g. Website Redesign / New Project">
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="form-message">Your Message *</label>
+                <textarea id="form-message" name="message" class="form-textarea" placeholder="Tell me about your project goals, pages needed, and desired timeline..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                <span>Send Message to Email</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 21. PREMIUM FOOTER -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand">
+          <div class="brand-logo" style="margin-bottom: 0.85rem;">
+            <div class="brand-icon">D</div>
+            <div class="brand-text">DARSHAN<span>.</span></div>
+          </div>
+          <p>Frontend Developer & UI Engineer crafting modern, responsive, and blazing fast digital products.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Navigation</h4>
+          <div class="footer-links-list">
+            <a href="#hero" class="footer-link">Home</a>
+            <a href="#about" class="footer-link">About Me</a>
+            <a href="#skills" class="footer-link">Skills</a>
+            <a href="#services" class="footer-link">Services</a>
+            <a href="#projects" class="footer-link">Projects</a>
+            <a href="#contact" class="footer-link">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Socials</h4>
+          <div class="footer-links-list">
+            <a href="https://github.com/Darshanmalhi59" target="_blank" class="footer-link" rel="noopener">GitHub (@Darshanmalhi59)</a>
+            <a href="https://linkedin.com" target="_blank" class="footer-link" rel="noopener">LinkedIn</a>
+            <a href="https://instagram.com" target="_blank" class="footer-link" rel="noopener">Instagram</a>
+            <a href="https://wa.me/923363924510" target="_blank" class="footer-link" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Direct Contact</h4>
+          <div class="footer-links-list">
+            <span style="font-size: 0.95rem; color: var(--text-primary);">03363924510</span>
+            <span style="font-size: 0.95rem; color: var(--cyan-400);">darshanmalhi59@gmail.com</span>
+            <span style="font-size: 0.88rem; color: var(--text-muted);">Pakistan (Available Worldwide)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-row">
+        <div>© 2026 <strong>Darshan Malhi (Dashu Raja)</strong>. All Rights Reserved.</div>
+        <div>GitHub: <a href="https://github.com/Darshanmalhi59/portfolio" target="_blank" style="color: var(--cyan-400); text-decoration: underline;">Darshanmalhi59/portfolio</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-To-Top Button -->
+  <button class="scroll-top-btn" id="scroll-top-btn" title="Back to Top" aria-label="Back to top">
+    ↑
+  </button>
+
+  <!-- Universal Modal Backdrop Container -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close dialog">✕</button>
+      <div id="modal-dynamic-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container"></div>
+
+  <!-- JavaScript Modules (Loaded in clean dependency order) -->
+  <script src="js/data.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/github.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
