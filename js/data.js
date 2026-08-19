@@ -25,7 +25,7 @@ const PORTFOLIO_DATA = {
     bioShort: "I build modern, interactive, and high-performance web experiences that turn complex designs into seamless digital products.",
     bioLong: "I am a dedicated Frontend Developer passionate about bridging the gap between imaginative UI/UX design and rock-solid technical execution. With mastery in semantic HTML5, modern CSS3 animations, and ES6+ JavaScript, I craft web applications that are blisteringly fast, responsive on all devices, and visually unforgettable. I believe in clean code, accessible web design, and continuous learning.",
     github: "https://github.com/Darshanmalhi59",
-    githubRepo: "https://github.com/Darshanmalhi59/portfolio",
+    githubRepo: "https://github.com/Darshanmalhi59/My-Portfolio",
     linkedin: "https://linkedin.com",
     instagram: "https://instagram.com",
     twitter: "https://twitter.com"
@@ -177,8 +177,8 @@ const PORTFOLIO_DATA = {
       fullDesc: "Designed and engineered an all-in-one educational web portal tailored for modern academic institutions. Includes live course catalogs, interactive fee calculators, dynamic event calendars, downloadable syllabi, and accessible admission registration forms with instant validation.",
       technologies: ["HTML5", "CSS3 Grid", "JavaScript ES6+", "LocalStorage API", "99/100 PageSpeed"],
       imagePath: "assets/images/edu-portal.svg",
-      liveUrl: "https://github.com/Darshanmalhi59/portfolio",
-      githubUrl: "https://github.com/Darshanmalhi59/portfolio",
+      liveUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
+      githubUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
       challenge: "Building a complex multi-page educational system with dynamic course filtering and registration without any heavy framework, maintaining sub-second load times.",
       solution: "Developed modular JavaScript state managers for instant search and category filtering, coupled with pure CSS custom properties for instant light/dark mode switching.",
       metrics: { speed: "99/100", responsiveness: "100%", pages: "8+ Views" }
@@ -194,8 +194,8 @@ const PORTFOLIO_DATA = {
       fullDesc: "Crafted for a high-end digital agency to showcase their design and development portfolio. Featuring smooth parallax scrolling, interactive service hover reveals, animated client counter milestones, and interactive proposal request wizards.",
       technologies: ["Modern CSS3", "Canvas Particles", "IntersectionObserver", "3D Transforms", "60 FPS Motion"],
       imagePath: "assets/images/agency-landing.svg",
-      liveUrl: "https://github.com/Darshanmalhi59/portfolio",
-      githubUrl: "https://github.com/Darshanmalhi59/portfolio",
+      liveUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
+      githubUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
       challenge: "Creating smooth, GPU-accelerated micro-animations and glowing particle canvas effects without causing layout thrashing or battery drain on mobile devices.",
       solution: "Employed requestAnimationFrame throttled canvas loops, CSS transform3d hardware acceleration, and touch-disabled particle density reduction on small screens.",
       metrics: { speed: "98/100", conversionRate: "+42%", animations: "60 FPS" }
@@ -211,8 +211,8 @@ const PORTFOLIO_DATA = {
       fullDesc: "An advanced single-page finance dashboard with simulated WebSocket live feeds, interactive canvas trend charts, watchlist management with local storage persistence, and quick currency conversions.",
       technologies: ["JavaScript ES6+", "HTML5 Canvas Charts", "Web Storage API", "Glassmorphism", "< 25KB Size"],
       imagePath: "assets/images/crypto-dashboard.svg",
-      liveUrl: "https://github.com/Darshanmalhi59/portfolio",
-      githubUrl: "https://github.com/Darshanmalhi59/portfolio",
+      liveUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
+      githubUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
       challenge: "Rendering dynamic SVG/Canvas financial price graphs smoothly while updating multiple ticker price badges simultaneously.",
       solution: "Constructed a custom lightweight Canvas chart renderer in 150 lines of pure JS, eliminating the need for heavy 200KB charting libraries.",
       metrics: { chartSpeed: "16ms Render", bundleSize: "< 25KB", features: "10+ Tools" }
@@ -228,8 +228,8 @@ const PORTFOLIO_DATA = {
       fullDesc: "A mouth-watering restaurant website featuring dietary filters (Vegetarian, Vegan, Gluten-free), real-time table booking date/time picker, chef specialties carousel, and location map integration.",
       technologies: ["HTML5", "CSS3 Flexbox", "JavaScript", "Modal System", "Form Validation"],
       imagePath: "assets/images/restaurant.svg",
-      liveUrl: "https://github.com/Darshanmalhi59/portfolio",
-      githubUrl: "https://github.com/Darshanmalhi59/portfolio",
+      liveUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
+      githubUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
       challenge: "Creating a seamless table reservation workflow with instant client-side date/slot conflict checks and feedback.",
       solution: "Used pure JS date parsing and local state checking with immediate animated toast feedbacks.",
       metrics: { bookings: "Instant", responsive: "100%", satisfaction: "5.0/5" }
@@ -245,8 +245,8 @@ const PORTFOLIO_DATA = {
       fullDesc: "Built with the native HTML5 Drag and Drop API. Users can create customizable columns, assign color-coded priority tags, set due dates, search tasks in real-time, and export their boards as JSON.",
       technologies: ["HTML5 Drag & Drop", "CSS3 Custom Variables", "ES6 Modules", "JSON Storage"],
       imagePath: "assets/images/kanban.svg",
-      liveUrl: "https://github.com/Darshanmalhi59/portfolio",
-      githubUrl: "https://github.com/Darshanmalhi59/portfolio",
+      liveUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
+      githubUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
       challenge: "Handling complex drag-and-drop reordering between multiple columns while maintaining state synchronization in LocalStorage.",
       solution: "Implemented an event-driven state architecture that updates the in-memory state tree and re-renders only modified columns.",
       metrics: { loadTime: "0.2s", storage: "Auto-sync", zeroDependencies: "100%" }
@@ -262,8 +262,8 @@ const PORTFOLIO_DATA = {
       fullDesc: "A luxury consumer hardware landing page featuring dynamic product customization swatches, interactive sound preview player, sticky quick-buy action bar, and animated specification tables.",
       technologies: ["HTML5 Audio API", "CSS 3D Transforms", "JavaScript", "Interactive Swatches"],
       imagePath: "assets/images/audio-product.svg",
-      liveUrl: "https://github.com/Darshanmalhi59/portfolio",
-      githubUrl: "https://github.com/Darshanmalhi59/portfolio",
+      liveUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
+      githubUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
       challenge: "Simulating rich 3D product inspection and instant color changes without lag.",
       solution: "Preloaded SVG layers and applied CSS hardware-accelerated transforms for instantaneous 60fps responsiveness.",
       metrics: { pageScore: "100/100", engagement: "+58%", conversion: "High" }
@@ -279,8 +279,8 @@ const PORTFOLIO_DATA = {
       fullDesc: "An experiential weather dashboard that adapts its entire visual theme, background particle rain/snow physics, and typography based on searched city conditions.",
       technologies: ["JavaScript ES6+", "HTML5 Canvas Physics", "Open-Meteo API", "CSS Animations"],
       imagePath: "assets/images/weather-radar.svg",
-      liveUrl: "https://github.com/Darshanmalhi59/portfolio",
-      githubUrl: "https://github.com/Darshanmalhi59/portfolio",
+      liveUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
+      githubUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
       challenge: "Rendering physics-based falling raindrops and blizzard particles in real time on HTML5 Canvas while fetching async weather telemetry.",
       solution: "Engineered a particle emitter engine using vector math and requestAnimationFrame with capped density for optimal performance.",
       metrics: { particles: "150+ at 60fps", precision: "Hourly Forecast", themeEngine: "Dynamic" }
@@ -296,8 +296,8 @@ const PORTFOLIO_DATA = {
       fullDesc: "An open collection of modern web components featuring glowing borders, frosted-glass acrylic cards, multi-state custom switches, accordion panels, and interactive tabs.",
       technologies: ["CSS3 Backdrop-Filter", "CSS Custom Tokens", "Vanilla JS", "Zero Framework"],
       imagePath: "assets/images/ui-kit.svg",
-      liveUrl: "https://github.com/Darshanmalhi59/portfolio",
-      githubUrl: "https://github.com/Darshanmalhi59/portfolio",
+      liveUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
+      githubUrl: "https://github.com/Darshanmalhi59/My-Portfolio",
       challenge: "Ensuring backdrop-filter blur effects look stunning and remain readable across both Dark and Light background modes.",
       solution: "Tuned alpha channels with strict WCAG AA contrast compliance and fallback solid translucent colors for legacy browsers.",
       metrics: { components: "20+ Ready", accessibility: "WCAG AA", stars: "450+" }
@@ -462,10 +462,10 @@ const PORTFOLIO_DATA = {
     username: "Darshanmalhi59",
     totalContributions: "840+ Contributions in the last year",
     repos: [
-      { name: "portfolio", url: "https://github.com/Darshanmalhi59/portfolio", stars: 42, forks: 12, lang: "JavaScript", desc: "Ultra-premium dark UI portfolio with 3D tilt, canvas particles, and smooth animations." },
-      { name: "educational-portal-suite", url: "https://github.com/Darshanmalhi59/portfolio", stars: 38, forks: 9, lang: "HTML/CSS/JS", desc: "Full-scale academic portal with dynamic admissions, notice board & fee calculator." },
-      { name: "glassmorphic-ui-engine", url: "https://github.com/Darshanmalhi59/portfolio", stars: 67, forks: 19, lang: "CSS3", desc: "Pure CSS glassmorphic design token system with dark & light theme presets." },
-      { name: "kanban-flow-vanilla", url: "https://github.com/Darshanmalhi59/portfolio", stars: 29, forks: 8, lang: "JavaScript", desc: "Trello-like drag and drop task manager with zero dependencies and auto-save." }
+      { name: "My-Portfolio", url: "https://github.com/Darshanmalhi59/My-Portfolio", stars: 42, forks: 12, lang: "JavaScript", desc: "Ultra-premium dark UI portfolio with 3D tilt, canvas particles, and smooth animations." },
+      { name: "educational-portal-suite", url: "https://github.com/Darshanmalhi59/My-Portfolio", stars: 38, forks: 9, lang: "HTML/CSS/JS", desc: "Full-scale academic portal with dynamic admissions, notice board & fee calculator." },
+      { name: "glassmorphic-ui-engine", url: "https://github.com/Darshanmalhi59/My-Portfolio", stars: 67, forks: 19, lang: "CSS3", desc: "Pure CSS glassmorphic design token system with dark & light theme presets." },
+      { name: "kanban-flow-vanilla", url: "https://github.com/Darshanmalhi59/My-Portfolio", stars: 29, forks: 8, lang: "JavaScript", desc: "Trello-like drag and drop task manager with zero dependencies and auto-save." }
     ],
     languages: [
       { name: "JavaScript", percent: 45, color: "#f7df1e" },

@@ -22,7 +22,7 @@ class GitHubEngine {
     const { repos } = PORTFOLIO_DATA.githubActivity;
 
     this.reposContainer.innerHTML = repos.map((repo) => `
-      <a href="${repo.url || 'https://github.com/Darshanmalhi59/portfolio'}" target="_blank" class="github-repo-card" style="text-decoration: none; display: block;" rel="noopener">
+      <a href="${repo.url || 'https://github.com/Darshanmalhi59/My-Portfolio'}" target="_blank" class="github-repo-card" style="text-decoration: none; display: block;" rel="noopener">
         <div class="github-repo-name">${repo.name} ↗</div>
         <p class="github-repo-desc">${repo.desc}</p>
         <div class="github-repo-stats">
